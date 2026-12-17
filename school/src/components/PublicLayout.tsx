@@ -23,7 +23,7 @@ export default function PublicLayout() {
       <header className="site-header">
         <div className="container header-inner">
           <Link to="/" className="brand" aria-label={s.school_name}>
-            <img src="/logo.png" alt="" />
+            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="" />
             <div><strong>Meegahathanna</strong><small>Primary College</small></div>
           </Link>
           <nav className="nav" aria-label="Main">
